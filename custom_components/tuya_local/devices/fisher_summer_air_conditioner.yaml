@@ -21,6 +21,9 @@ products:
   - id: hrzr8mr0mtgfwwri
     manufacturer: Rotenso
     model: Teta
+  - id: klo4xmr94giahmug
+    manufacturer: DELLA
+    model: Vario TL-12K2VB-23S-I+O
 entities:
   - entity: climate
     translation_only_key: aircon_extra
